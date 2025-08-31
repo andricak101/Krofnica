@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krofnica!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="icon" type="image/png" href="krofna.png">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Krofnica!</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="o-nama.html">O nama</a></li>
+            <li><a href="lokacije.html">Lokacije</a></li>
+            <li><a href="cenovnik.html">Cenovnik</a></li>
+        </ul>
+        <div class="nav-auth">
+            <div id="userWelcome" class="hidden"></div>
+            <button id="openAuth" class="auth-btn">Prijavi se</button>
+            <button id="logoutBtn" class="auth-btn hidden">Odjavi se</button>
+            <button id="openOrder" class="auth-btn">Poruči</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="krofna.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1>UKUS KOJI SE PAMTI</h1>
+            <p>Tradicija koja traje.</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>Krofnica</h2>
+        <p>Krofnica&trade; je nastala 1995. godine kao mali porodični biznis koji je imao viziju kako da promeni recept.<br>
+Kroz godine posvećenosti kvalitetu, postali smo broj 1 u regionu.<br><br>
+Naša misija je jednostavna, svaka krofna treba da donese savršen ukus i radost.<br>
+Tradicionalno, sa ljubavlju i pažnjom u svakom zalogaju.<br> </p>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Ostali proizvodi</h2>
+        <div class="projects">
+            <div class="project-card">Krofnica Merch</div>
+            <div class="project-card">Krofnica InstantTesto</div>
+            <div class="project-card">Krofnica Filovi</div>
+        </div>
+    </section>
+
+<section id="pricing" class="section">
+    <h2>Krofne</h2>
+    <div class="projects">
+        <div class="project-card">Čokoladna krofna<br><strong>120din</strong></div>
+        <div class="project-card">Pistaći krofna<br><strong>150din</strong></div>
+        <div class="project-card">Snickers krofna<br><strong>180din</strong></div>
+        <div class="project-card">Vanila krofna<br><strong>110din</strong></div>
+        <div class="project-card">Karamel krofna<br><strong>130din</strong></div>
+        <div class="project-card">Malina krofna<br><strong>140din</strong></div>
+        <div class="project-card">Nutella krofna<br><strong>160din</strong></div>
+        <div class="project-card">Kokos krofna<br><strong>120din</strong></div>
+        <div class="project-card">Breskva krofna<br><strong>130din</strong></div>
+        <div class="project-card">Lešnik krofna<br><strong>150din</strong></div>
+    </div>
+</section>
+
+
+    <div id="authModal" class="auth-modal hidden">
+        <div class="form-container">
+            <span id="closeAuth" class="close-btn">&times;</span>
+            <form id="loginForm">
+                <h2>Prijava</h2>
+                <input type="text" placeholder="Korisničko ime" required>
+                <input type="password" placeholder="Lozinka" required>
+                <button type="submit">Prijavi se</button>
+                <div style="text-align:center; margin-top: 1rem;">
+                    <button id="showRegister" type="button">Nemate nalog? Registrujte se</button>
+                </div>
+            </form>
+            <form id="registerForm" class="hidden">
+                <h2>Registracija</h2>
+                <input type="text" placeholder="Ime" required>
+                <input type="text" placeholder="Prezime" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Lozinka" required>
+                <button type="submit">Registruj se</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="orderModal" class="auth-modal hidden">
+        <div class="form-container">
+            <span id="closeOrder" class="close-btn">&times;</span>
+            <form id="orderForm">
+                <h2>Porudžbina</h2>
+                <input type="text" id="orderName" placeholder="Ime i Prezime" required>
+                <input type="text" id="orderAddress" placeholder="Adresa" required>
+                <input type="tel" id="orderPhone" placeholder="Telefon" required>
+                <select id="orderProduct" required>
+                    <option value="">Izaberi proizvod</option>
+                    <option value="Krofnica Merch">Krofnica Merch</option>
+                    <option value="Krofnica InstantTesto">Krofnica InstantTesto</option>
+                    <option value="Čokoladna krofna">Čokoladna krofna</option>
+                    <option value="Pistaći krofna">Pistaći krofna</option>
+                    <option value="Vanila krofna">Vanila krofna</option>
+                    <option value="Karamel krofna ">Karamel krofna </option>
+                    <option value="Nutella krofna ">Nutella krofna </option>
+                    <option value="Kokos krofna ">Kokos krofna </option>
+                    <option value="Breskva krofna ">Breskva krofna </option>
+                    <option value="Lešnik krofna">Lešnik krofna</option>
+                </select>
+                <button type="submit">Poruči</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Kontakt: kontakt@krofnica.rs | Telefon: +381 060-334-499-6</p>
+            <p>&copy; 2025 Krofnica&trade;</p>
+        </div>
+    </footer>
+
+</body>
+</html>
